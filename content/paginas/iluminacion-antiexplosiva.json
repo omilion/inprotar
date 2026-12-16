@@ -7,8 +7,8 @@
   ],
   "protegida": false,
   "seo": {
-    "titulo": "Iluminacion Antiexplosiva LED - INPROTAR",
-    "descripcion": "Iluminación Antiexplosiva LED​ ATEX  diseñadas específicamente para zonas clasificadas como 2 y 22, donde la seguridad es crítica. Estas luminarias están",
+    "titulo": "Iluminación antiexplosiva LED ATEX zonas 2 y 22 | INPROTAR",
+    "descripcion": "Luminarias LED antiexplosivas ATEX para zonas 2 y 22 en industria petroquímica, alimentos, granos y minería. Asesoría técnica y suministro en Chile.",
     "imagen": {
       "src": "/wp-content/uploads/2024/08/hazardous-location-lighting.webp",
       "alt": "Iluminación antiexplosiva",
@@ -16,7 +16,7 @@
       "alto": 301
     },
     "publicado": "2024-08-20T15:55:00-04:00",
-    "modificado": "2024-08-28T00:21:56-04:00",
+    "modificado": "2026-12-16T18:50:37.747Z",
     "jsonld": {
       "@context": "https://schema.org",
       "@graph": [
@@ -144,10 +144,12 @@
       "titulo": {
         "texto": "Iluminación Segura y Eficiente en Zonas de Riesgo 2 y 22",
         "nivel": "h2"
-      }
+      },
+      "alineacion": "centro"
     },
     {
       "tipo": "textoImagen",
+      "texto_md": "### Aplicaciones Comunes:\n\n- **Procesamiento de Alimentos y Bebidas:** Donde el polvo combustible puede ser un riesgo.\n- **Industria Petroquímica y Farmacéutica:** Ambientes con gases y polvos inflamables que requieren medidas de seguridad extremas.\n- **Agricultura y Almacenamiento de Granos:** Áreas donde el polvo y los químicos presentan riesgos significativos.\n\n### Beneficios de las Luminarias ATEX de Inprotar\n\n- **Reducción de Costos Operativos:** Gracias a su alta eficiencia energética y durabilidad, las luminarias ATEX de Inprotar son una inversión inteligente para minimizar los costos operativos a largo plazo.\n- **Conformidad con Normativas:** Asegura que tu instalación cumpla con todas las regulaciones europeas de seguridad, protegiendo tanto a tu equipo como a tu infraestructura.\n- **Compatibilidad con Sistemas de Conectividad:** Integra nuestras luminarias en sistemas de control avanzados para una gestión más eficiente y segura.\n\nIluminación Antiexplosiva LED ATEX  diseñadas específicamente para zonas clasificadas como 2 y 22, donde la seguridad es crítica. Estas luminarias están preparadas para operar en entornos industriales peligrosos, garantizando que tu instalación cumpla con las normativas de seguridad más estrictas.",
       "imagen": {
         "src": "/wp-content/uploads/2024/08/hazardous-location-lighting.webp",
         "alt": "",
@@ -156,7 +158,6 @@
         "pie": "Iluminación Antiexplosiva LED​ Chile"
       },
       "imagenAlLado": "derecha",
-      "texto_md": "### Aplicaciones Comunes:\n\n- **Procesamiento de Alimentos y Bebidas:** Donde el polvo combustible puede ser un riesgo.\n- **Industria Petroquímica y Farmacéutica:** Ambientes con gases y polvos inflamables que requieren medidas de seguridad extremas.\n- **Agricultura y Almacenamiento de Granos:** Áreas donde el polvo y los químicos presentan riesgos significativos.\n\n### Beneficios de las Luminarias ATEX de Inprotar\n\n- **Reducción de Costos Operativos:** Gracias a su alta eficiencia energética y durabilidad, las luminarias ATEX de Inprotar son una inversión inteligente para minimizar los costos operativos a largo plazo.\n- **Conformidad con Normativas:** Asegura que tu instalación cumpla con todas las regulaciones europeas de seguridad, protegiendo tanto a tu equipo como a tu infraestructura.\n- **Compatibilidad con Sistemas de Conectividad:** Integra nuestras luminarias en sistemas de control avanzados para una gestión más eficiente y segura.\n\nIluminación Antiexplosiva LED ATEX  diseñadas específicamente para zonas clasificadas como 2 y 22, donde la seguridad es crítica. Estas luminarias están preparadas para operar en entornos industriales peligrosos, garantizando que tu instalación cumpla con las normativas de seguridad más estrictas.",
       "botones": []
     },
     {
@@ -164,7 +165,10 @@
       "fondo": "/wp-content/uploads/2024/08/Workers-Welding-in-a-Factory.jpg",
       "oscurecer": 0.5,
       "ladoTexto": "izquierda",
+      "antetitulo": "¡Descubre cómo nuestras luminarias pueden transformar tu industria!",
       "titulo": "Protege tu operación en zonas peligrosas con Inprotar",
+      "colorTitulo": "#ffaa00",
+      "texto_md": "Nuestras soluciones de iluminación ATEX están diseñadas para resistir las condiciones más duras y garantizar un rendimiento seguro y confiable en zonas de riesgo.",
       "botones": [
         {
           "texto": "whatssapp",
@@ -176,17 +180,15 @@
           "url": "https://wa.me/56990894601?text=Quiero%20agendar%20una%20visita",
           "estilo": "contornoClaro"
         }
-      ],
-      "antetitulo": "¡Descubre cómo nuestras luminarias pueden transformar tu industria!",
-      "colorTitulo": "#ffaa00",
-      "texto_md": "Nuestras soluciones de iluminación ATEX están diseñadas para resistir las condiciones más duras y garantizar un rendimiento seguro y confiable en zonas de riesgo."
+      ]
     },
     {
       "tipo": "titulo",
       "titulo": {
         "texto": "CATáLOGO iluminación antiexplosiva LED INPROTAR",
         "nivel": "h2"
-      }
+      },
+      "alineacion": "centro"
     },
     {
       "tipo": "fichas",
@@ -215,18 +217,21 @@
     },
     {
       "tipo": "texto",
-      "texto_md": "[Iluminación Antiexplosiva](/iluminacion-antiexplosiva/) LED ATEX de Inprotar están respaldadas por una garantía de hasta 5 años, cubriendo tanto defectos de fabricación como de materiales, lo que asegura que el producto funcione según lo prometido durante un período prolongado. Esta garantía abarca no solo la carcasa de la luminaria, sino también los componentes electrónicos, como los LED y los controladores, garantizando que la luminaria mantendrá su rendimiento durante toda su vida útil. Además, Inprotar ofrece soporte técnico especializado para asistir en la instalación y el mantenimiento de las luminarias ATEX, lo que resulta especialmente valioso en áreas donde el acceso a los equipos puede ser complicado y costoso.",
       "titulo": {
         "texto": "5 años de garantía",
         "nivel": "h2"
-      }
+      },
+      "texto_md": "[Iluminación Antiexplosiva](/iluminacion-antiexplosiva/) LED ATEX de Inprotar están respaldadas por una garantía de hasta 5 años, cubriendo tanto defectos de fabricación como de materiales, lo que asegura que el producto funcione según lo prometido durante un período prolongado. Esta garantía abarca no solo la carcasa de la luminaria, sino también los componentes electrónicos, como los LED y los controladores, garantizando que la luminaria mantendrá su rendimiento durante toda su vida útil. Además, Inprotar ofrece soporte técnico especializado para asistir en la instalación y el mantenimiento de las luminarias ATEX, lo que resulta especialmente valioso en áreas donde el acceso a los equipos puede ser complicado y costoso."
     },
     {
       "tipo": "bannerImagen",
       "fondo": "/wp-content/uploads/2024/08/e604ea05756532809eb6e3a786b75140.png",
       "oscurecer": 0.5,
       "ladoTexto": "derecha",
+      "antetitulo": "¡Contáctanos hoy y asegura tu industria!",
       "titulo": "¿Preocupado por la seguridad en zonas de riesgo?",
+      "colorTitulo": "#ffaa00",
+      "texto_md": "En Inprotar, nuestras luminarias ATEX para zonas 2 y 22 están diseñadas para brindarte la tranquilidad que necesitas en ambientes peligrosos. Protege a tu equipo y tu operación con iluminación segura y eficiente.",
       "botones": [
         {
           "texto": "whatssapp",
@@ -238,13 +243,11 @@
           "url": "https://wa.me/56990894601?text=Quiero%20agendar%20una%20visita",
           "estilo": "contornoClaro"
         }
-      ],
-      "antetitulo": "¡Contáctanos hoy y asegura tu industria!",
-      "colorTitulo": "#ffaa00",
-      "texto_md": "En Inprotar, nuestras luminarias ATEX para zonas 2 y 22 están diseñadas para brindarte la tranquilidad que necesitas en ambientes peligrosos. Protege a tu equipo y tu operación con iluminación segura y eficiente."
+      ]
     },
     {
       "tipo": "textoImagen",
+      "texto_md": "## ¿Qué son las Zonas 2 y 22?\n\nZona 2: Un área en la que no es probable que se produzca una atmósfera explosiva compuesta de gases, vapores o nieblas durante el funcionamiento normal, pero si ocurre, solo persistirá por un corto período de tiempo.\nZona 22: Un área en la que no es probable que se produzca una atmósfera explosiva en forma de nube de polvo combustible en el aire durante el funcionamiento normal, pero si ocurre, persistirá solo durante un corto período de tiempo.\n\n### **Certificación y Cumplimiento Normativo:**\n\n- **Certificación ATEX:** Las luminarias diseñadas para zonas ATEX deben cumplir estrictamente con la Directiva ATEX 2014/34/UE, lo que asegura que son seguras para su uso en áreas donde hay riesgo de explosión. Esta certificación no solo es una exigencia regulatoria, sino que también garantiza que los productos han sido probados y validados bajo condiciones rigurosas.\n- **Certificaciones adicionales:** Es importante resaltar si las luminarias tienen otras certificaciones relevantes, como IECEx, que refuerzan su capacidad de operar en ambientes peligrosos.",
       "imagen": {
         "src": "/wp-content/uploads/2024/08/atex-zone-e1724286852222.jpg",
         "alt": "",
@@ -253,7 +256,6 @@
         "pie": "Iluminación Antiexplosiva LED Chile"
       },
       "imagenAlLado": "izquierda",
-      "texto_md": "## ¿Qué son las Zonas 2 y 22?\n\nZona 2: Un área en la que no es probable que se produzca una atmósfera explosiva compuesta de gases, vapores o nieblas durante el funcionamiento normal, pero si ocurre, solo persistirá por un corto período de tiempo.\nZona 22: Un área en la que no es probable que se produzca una atmósfera explosiva en forma de nube de polvo combustible en el aire durante el funcionamiento normal, pero si ocurre, persistirá solo durante un corto período de tiempo.\n\n### **Certificación y Cumplimiento Normativo:**\n\n- **Certificación ATEX:** Las luminarias diseñadas para zonas ATEX deben cumplir estrictamente con la Directiva ATEX 2014/34/UE, lo que asegura que son seguras para su uso en áreas donde hay riesgo de explosión. Esta certificación no solo es una exigencia regulatoria, sino que también garantiza que los productos han sido probados y validados bajo condiciones rigurosas.\n- **Certificaciones adicionales:** Es importante resaltar si las luminarias tienen otras certificaciones relevantes, como IECEx, que refuerzan su capacidad de operar en ambientes peligrosos.",
       "botones": []
     },
     {
