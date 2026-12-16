@@ -5,16 +5,16 @@
   "marcas": [],
   "protegida": false,
   "seo": {
-    "titulo": "Iluminación Profesional Conectada​ - INPROTAR",
-    "descripcion": "Iluminación Profesional Conectada para sectores como minería, naves industriales, alumbrado público, acuicultura, horticultura y oficinas.",
+    "titulo": "Iluminación profesional LED y solar en Chile | INPROTAR",
+    "descripcion": "Iluminación profesional LED y solar para minería, industria y alumbrado público: diseño bajo DS N°1, suministro, puesta en marcha y telegestión.",
     "imagen": {
       "src": "/wp-content/uploads/2024/07/DSC_1925DnnSC_1925_1-Large.png",
-      "alt": "iluminación profesional conectada​",
+      "alt": "iluminación profesional conectada",
       "ancho": 1080,
       "alto": 1618
     },
     "publicado": "2024-07-26T19:50:48-04:00",
-    "modificado": "2026-12-16T18:51:08.768Z",
+    "modificado": "2026-12-16T18:51:11.718Z",
     "jsonld": {
       "@context": "https://schema.org",
       "@graph": [
