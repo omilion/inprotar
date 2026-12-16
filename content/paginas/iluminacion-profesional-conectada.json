@@ -14,7 +14,7 @@
       "alto": 1618
     },
     "publicado": "2024-07-26T19:50:48-04:00",
-    "modificado": "2024-08-27T20:49:24-04:00",
+    "modificado": "2026-12-16T18:51:08.768Z",
     "jsonld": {
       "@context": "https://schema.org",
       "@graph": [
@@ -150,45 +150,53 @@
       "columnas": 3,
       "tarjetas": [
         {
+          "titulo": "LUMINARIA SOLAR SOL-ONE",
+          "imagen": "/wp-content/uploads/2026/11/luminaria-solar-sol-one-schreder.png",
+          "texto": "Luminaria solar todo en uno de Schréder para caminos, accesos y faenas mineras. INPROTAR calcula la autonomía para tu sitio y define la dimerización que exige el DS N°1.",
+          "url": "/luminaria-solar-sol-one/",
+          "textoBoton": "Ver SOL-ONE"
+        },
+        {
           "titulo": "ALUMBRADO PÚBLICO LED",
           "imagen": "/wp-content/uploads/2024/07/Gaiserwald_Strassen_HR_17_4c-16-9-1.webp",
-          "texto": "Descubre cómo nuestras soluciones de iluminación LED pueden transformar tu instalación acuícola, mejorando la producción y el bienestar de tus peces. En Inprotar ofrecemos tecnología de iluminación de vanguardia diseñada específicamente para acuicultura, tanto en tierra como en ambientes marinos.",
+          "texto": "Alumbrado LED para calles, caminos industriales y accesos a faena, con diseño lumínico bajo el DS N°1 y suministro en todo Chile.",
+          "url": "/alumbrado-publico-led/",
           "textoBoton": "Ver alumbrado público"
         },
         {
           "titulo": "ILUMINACIÓN SOLAR LED",
           "imagen": "/wp-content/uploads/2024/07/Signify-luminarias-1.jpg",
           "texto": "En Inprotar, ofrecemos soluciones de alumbrado público solar con las avanzadas luminarias SunStay. Ideales para aplicaciones industriales y viales, nuestros sistemas de iluminación garantizan eficiencia, sostenibilidad y durabilidad.",
-          "textoBoton": "Ver iluminacón solar",
-          "url": "/alumbrado-publico-solar/"
+          "url": "/alumbrado-publico-solar/",
+          "textoBoton": "Ver iluminación solar"
         },
         {
           "titulo": "CAMPANAS LED INDUSTRIALES",
           "imagen": "/wp-content/uploads/2024/06/top-view-modern-operational-plant-producing-fiberglass-heavy-industry-machinery-metalworking-workshop-concept-scaled.jpg",
-          "texto": "Descubre cómo nuestras soluciones de iluminación UV-C pueden transformar tus espacios, eliminando efectivamente virus, bacterias y otros patógenos. En Inprotar ofrecemos tecnología de desinfección UV-C de última generación, diseñada para aplicaciones en superficies, objetos y agua.",
-          "textoBoton": "Ver iluminación naves y galpones",
-          "url": "/campanas-led-industriales/"
+          "texto": "Campanas LED de alta eficiencia con control inalámbrico para naves, bodegas y plantas industriales, con 5 años de garantía.",
+          "url": "/campanas-led-industriales/",
+          "textoBoton": "Ver iluminación naves y galpones"
         },
         {
           "titulo": "PROYECTORES DE ÁREA LED",
           "imagen": "/wp-content/uploads/2024/07/alumbrado-industrial-1.jpg",
-          "texto": "Descubre cómo nuestras soluciones de iluminación LED pueden transformar tu instalación acuícola, mejorando la producción y el bienestar de tus peces. En Inprotar ofrecemos tecnología de iluminación de vanguardia diseñada específicamente para acuicultura, tanto en tierra como en ambientes marinos.",
-          "textoBoton": "Ver proyectores de área",
-          "url": "/proyector-de-area-led/"
+          "texto": "Proyectores LED IP66 e IK08 para patios, puertos, faenas, estacionamientos y recintos deportivos.",
+          "url": "/proyectores-de-area-led/",
+          "textoBoton": "Ver proyectores de área"
         },
         {
           "titulo": "ILUMINACIÓN ANTIEXPLOSIVA LED",
           "imagen": "/wp-content/uploads/2024/07/image-10-1024x493-1.png",
           "texto": "En Inprotar, ofrecemos soluciones de iluminación ATEX diseñadas específicamente para zonas clasificadas como 2 y 22, donde la seguridad es crítica. Estas luminarias están preparadas para operar en entornos industriales peligrosos, garantizando que tu instalación cumpla con las normativas de seguridad más estrictas.",
-          "textoBoton": "Ver iluminacón antiexplosiva",
-          "url": "/iluminacion-antiexplosiva/"
+          "url": "/iluminacion-antiexplosiva/",
+          "textoBoton": "Ver iluminación antiexplosiva"
         },
         {
           "titulo": "ILUMINACIÓN INTERIOR",
           "imagen": "/wp-content/uploads/2024/07/141872-10058098.webp",
-          "texto": "Descubre cómo nuestras soluciones de iluminación UV-C pueden transformar tus espacios, eliminando efectivamente virus, bacterias y otros patógenos. En Inprotar ofrecemos tecnología de desinfección UV-C de última generación, diseñada para aplicaciones en superficies, objetos y agua.",
-          "textoBoton": "Ver iluminación interior",
-          "url": "/iluminacion-interior-led/"
+          "texto": "Iluminación LED para oficinas, centros educacionales y espacios comerciales, enfocada en ahorro de energía y confort visual.",
+          "url": "/iluminacion-interior-led/",
+          "textoBoton": "Ver iluminación interior"
         }
       ]
     },
@@ -204,22 +212,22 @@
           "titulo": "ILUMINACIÓN PARA ACUICULTURA",
           "imagen": "/wp-content/uploads/2024/07/1687265348163.jpeg",
           "texto": "Descubre cómo nuestras soluciones de iluminación LED pueden transformar tu instalación acuícola, mejorando la producción y el bienestar de tus peces. En Inprotar ofrecemos tecnología de iluminación de vanguardia diseñada específicamente para acuicultura, tanto en tierra como en ambientes marinos.",
-          "textoBoton": "Ver acuicultura LED",
-          "url": "/iluminacion-para-acuicultura/"
+          "url": "/iluminacion-para-acuicultura/",
+          "textoBoton": "Ver acuicultura LED"
         },
         {
           "titulo": "ILUMIACIÓN PARA HORTICULTURA",
           "imagen": "/wp-content/uploads/2024/07/1687262121456.jpeg",
           "texto": "Transforma tu cultivo con nuestras soluciones de iluminación LED diseñadas específicamente para horticultura. En Inprotar ofrecemos tecnología de vanguardia que mejora el rendimiento, la calidad y la eficiencia de tus cultivos en invernaderos, granjas verticales y otras instalaciones.",
-          "textoBoton": "Ver horticultura LED",
-          "url": "/iluminacion-para-horticultura/"
+          "url": "/iluminacion-para-horticultura/",
+          "textoBoton": "Ver horticultura LED"
         },
         {
           "titulo": "DESINFECCIÓN UVC",
           "imagen": "/wp-content/uploads/2024/07/1687265368283.jpeg",
           "texto": "Descubre cómo nuestras soluciones de iluminación UV-C pueden transformar tus espacios, eliminando efectivamente virus, bacterias y otros patógenos. En Inprotar ofrecemos tecnología de desinfección UV-C de última generación, diseñada para aplicaciones en superficies, objetos y agua.",
-          "textoBoton": "Ver desinfección UV-C",
-          "url": "/iluminacion-para-desinfeccion-uv-c/"
+          "url": "/iluminacion-para-desinfeccion-uv-c/",
+          "textoBoton": "Ver desinfección UV-C"
         }
       ]
     },
