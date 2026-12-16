@@ -7,8 +7,8 @@
   ],
   "protegida": false,
   "seo": {
-    "titulo": "Campanas LED industriales Chile- INPROTAR",
-    "descripcion": "Campanas LED industriales chile de las familias GreenPerform BY698X y BY570X están equipadas con la avanzada solución inalámbrica EcoSet, diseñada",
+    "titulo": "Campanas LED industriales para naves y bodegas | INPROTAR",
+    "descripcion": "Campanas LED industriales de alta eficiencia con control inalámbrico para naves, bodegas y plantas en Chile. Estudio lumínico y 5 años de garantía.",
     "imagen": {
       "src": "/wp-content/uploads/2024/08/BY570P-LED250-SPP-1024x683.jpg",
       "alt": "Campanas LED industriales",
@@ -16,7 +16,7 @@
       "alto": 534
     },
     "publicado": "2024-08-20T01:37:18-04:00",
-    "modificado": "2024-08-27T13:55:48-04:00",
+    "modificado": "2026-12-16T18:50:01.592Z",
     "jsonld": {
       "@context": "https://schema.org",
       "@graph": [
@@ -144,7 +144,8 @@
       "titulo": {
         "texto": "Campanas LED industriales con un rendimiento optimizado y sistema de control inalámbrico para la industria.",
         "nivel": "h2"
-      }
+      },
+      "alineacion": "centro"
     },
     {
       "tipo": "introIconos",
@@ -195,7 +196,10 @@
       "fondo": "/wp-content/uploads/2024/08/High-Bay-Lights-8.jpg",
       "oscurecer": 0.12,
       "ladoTexto": "izquierda",
+      "antetitulo": "¡Confía en Inprotar para estudios personalizados y soluciones a medida!",
       "titulo": "La altura de tu nave industrial no es un problema",
+      "colorTitulo": "#fff900",
+      "texto_md": "No importa qué tan alto o complejo sea tu espacio industrial, en Inprotar tenemos la solución perfecta para ti. Con nuestras campanas LED de alto rendimiento y un enfoque personalizado, garantizamos que cada rincón de tu nave esté iluminado de manera eficiente.",
       "botones": [
         {
           "texto": "whatssapp",
@@ -207,10 +211,7 @@
           "url": "https://wa.me/56990894601?text=Quiero%20agendar%20una%20visita",
           "estilo": "contornoClaro"
         }
-      ],
-      "antetitulo": "¡Confía en Inprotar para estudios personalizados y soluciones a medida!",
-      "colorTitulo": "#fff900",
-      "texto_md": "No importa qué tan alto o complejo sea tu espacio industrial, en Inprotar tenemos la solución perfecta para ti. Con nuestras campanas LED de alto rendimiento y un enfoque personalizado, garantizamos que cada rincón de tu nave esté iluminado de manera eficiente."
+      ]
     },
     {
       "tipo": "fichas",
@@ -241,18 +242,21 @@
     },
     {
       "tipo": "texto",
-      "texto_md": "[Campanas LED industriales](/campanas-led-industriales/) de Inprotar, como las familias BY698X y BY570X, vienen con una garantía de 5 años, lo que asegura tranquilidad y confianza en cada instalación. Esta garantía cubre posibles defectos de fabricación y asegura un rendimiento óptimo durante un largo periodo. Además, la durabilidad y la eficiencia energética de estas luminarias están respaldadas por estrictas certificaciones de calidad y estándares de seguridad, garantizando que tu inversión esté protegida a largo plazo.",
       "titulo": {
         "texto": "5 años de garantía",
         "nivel": "h2"
-      }
+      },
+      "texto_md": "[Campanas LED industriales](/campanas-led-industriales/) de Inprotar, como las familias BY698X y BY570X, vienen con una garantía de 5 años, lo que asegura tranquilidad y confianza en cada instalación. Esta garantía cubre posibles defectos de fabricación y asegura un rendimiento óptimo durante un largo periodo. Además, la durabilidad y la eficiencia energética de estas luminarias están respaldadas por estrictas certificaciones de calidad y estándares de seguridad, garantizando que tu inversión esté protegida a largo plazo."
     },
     {
       "tipo": "bannerImagen",
       "fondo": "/wp-content/uploads/2024/08/GreenPerform-Highbay-Rectangular-4-Lit-up.png",
       "oscurecer": 0.5,
       "ladoTexto": "derecha",
+      "antetitulo": "¡Da el salto a la gestión inteligente de iluminación con Inprotar!",
       "titulo": "Control Total y Gestión Inteligente de Activos con Inprotar",
+      "colorTitulo": "#fff900",
+      "texto_md": "Maximiza la eficiencia y controla cada aspecto de tu iluminación industrial con nuestro avanzado sistema de control. Con Interact Pro, no solo supervisas el rendimiento de tus luminarias, sino que gestionas activos, optimizas el consumo energético y recibes alertas en tiempo real. En Inprotar, te ofrecemos la tecnología para convertir tu industria en un ecosistema inteligente y conectado.",
       "botones": [
         {
           "texto": "whatssapp",
@@ -264,13 +268,15 @@
           "url": "https://wa.me/56990894601?text=Quiero%20agendar%20una%20visita",
           "estilo": "contornoClaro"
         }
-      ],
-      "antetitulo": "¡Da el salto a la gestión inteligente de iluminación con Inprotar!",
-      "colorTitulo": "#fff900",
-      "texto_md": "Maximiza la eficiencia y controla cada aspecto de tu iluminación industrial con nuestro avanzado sistema de control. Con Interact Pro, no solo supervisas el rendimiento de tus luminarias, sino que gestionas activos, optimizas el consumo energético y recibes alertas en tiempo real. En Inprotar, te ofrecemos la tecnología para convertir tu industria en un ecosistema inteligente y conectado."
+      ]
     },
     {
       "tipo": "textoImagen",
+      "titulo": {
+        "texto": "¿Estás maximizando la eficiencia de tu industria con la gestión inteligente de tus activos de iluminación?",
+        "nivel": "h2"
+      },
+      "texto_md": "La gestión de activos en iluminación industrial es una herramienta crucial para maximizar la eficiencia operativa y garantizar que tus luminarias conectadas funcionen de manera óptima en todo momento. Con sistemas de control avanzados como Interact, es posible monitorear el rendimiento de cada luminaria en tiempo real, recibir notificaciones automáticas sobre fallos y realizar mantenimientos preventivos. Esto no solo minimiza el tiempo de inactividad, sino que también asegura que la iluminación esté siempre en las condiciones adecuadas para evitar accidentes y mejorar la productividad.",
       "imagen": {
         "src": "/wp-content/uploads/2024/08/Picturjhujhe1-1024x984.png",
         "alt": "",
@@ -279,12 +285,7 @@
         "pie": "Campanas LED industriales"
       },
       "imagenAlLado": "izquierda",
-      "texto_md": "La gestión de activos en iluminación industrial es una herramienta crucial para maximizar la eficiencia operativa y garantizar que tus luminarias conectadas funcionen de manera óptima en todo momento. Con sistemas de control avanzados como Interact, es posible monitorear el rendimiento de cada luminaria en tiempo real, recibir notificaciones automáticas sobre fallos y realizar mantenimientos preventivos. Esto no solo minimiza el tiempo de inactividad, sino que también asegura que la iluminación esté siempre en las condiciones adecuadas para evitar accidentes y mejorar la productividad.",
-      "botones": [],
-      "titulo": {
-        "texto": "¿Estás maximizando la eficiencia de tu industria con la gestión inteligente de tus activos de iluminación?",
-        "nivel": "h2"
-      }
+      "botones": []
     },
     {
       "tipo": "faq",
