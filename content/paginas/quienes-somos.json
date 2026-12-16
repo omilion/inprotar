@@ -5,8 +5,8 @@
   "marcas": [],
   "protegida": false,
   "seo": {
-    "titulo": "Quienes somos - INPROTAR",
-    "descripcion": "En Inprotar SpA, somos expertos en soluciones de iluminación, automatización y tecnología digital avanzada. Fundada en 2024 por Enzo Tardones Contreras,",
+    "titulo": "Quiénes somos | INPROTAR SpA, liderada por Enzo Tardones",
+    "descripcion": "INPROTAR SpA, fundada en 2024 por Enzo Tardones: más de 25 años en iluminación, energía y automatización para minería e industria en Chile.",
     "imagen": {
       "src": "/wp-content/uploads/2024/06/43784e_b2aa8b74572a42b1b52fa73109c06fc7mv2-541x1024.webp",
       "alt": "Quienes somos"
@@ -80,7 +80,8 @@
           "inLanguage": "es"
         }
       ]
-    }
+    },
+    "modificado": "2026-12-16T18:49:32.398Z"
   },
   "bloques": [
     {
@@ -92,6 +93,7 @@
     },
     {
       "tipo": "textoImagen",
+      "texto_md": "### **Nosotros**\n\nEn **Inprotar SpA**, somos expertos en soluciones de iluminación, automatización y tecnología digital avanzada. Fundada en 2024 por Enzo Tardones Contreras, Inprotar nace con la experiencia de más de 25 años en la comercialización y venta de productos y servicios para la minería e industria. Nuestra misión es impulsar el éxito de nuestros clientes proporcionando soluciones personalizadas para la Industria 4.0 y 5.0.\n\nNos especializamos en proyectos de especialidad eléctrica, instrumentación, automatización y control. Nuestras soluciones e integraciones están diseñadas para la eficiencia energética, con un enfoque centrado en el bienestar de las personas y el planeta. Desde la iluminación conectada hasta la digitalización de procesos, en Inprotar brindamos un portafolio completo de productos y servicios, adaptándonos siempre a las necesidades y expectativas de nuestros clientes.",
       "imagen": {
         "src": "/wp-content/uploads/2024/06/43784e_b2aa8b74572a42b1b52fa73109c06fc7mv2-541x1024.webp",
         "alt": "",
@@ -99,7 +101,6 @@
         "alto": 1024
       },
       "imagenAlLado": "derecha",
-      "texto_md": "### **Nosotros**\n\nEn **Inprotar SpA**, somos expertos en soluciones de iluminación, automatización y tecnología digital avanzada. Fundada en 2024 por Enzo Tardones Contreras, Inprotar nace con la experiencia de más de 25 años en la comercialización y venta de productos y servicios para la minería e industria. Nuestra misión es impulsar el éxito de nuestros clientes proporcionando soluciones personalizadas para la Industria 4.0 y 5.0.\n\nNos especializamos en proyectos de especialidad eléctrica, instrumentación, automatización y control. Nuestras soluciones e integraciones están diseñadas para la eficiencia energética, con un enfoque centrado en el bienestar de las personas y el planeta. Desde la iluminación conectada hasta la digitalización de procesos, en Inprotar brindamos un portafolio completo de productos y servicios, adaptándonos siempre a las necesidades y expectativas de nuestros clientes.",
       "botones": []
     },
     {
@@ -111,7 +112,10 @@
       "fondo": "/wp-content/uploads/2024/07/warehouse-header-image2_3000x-1-scaled.webp",
       "oscurecer": 0.5,
       "ladoTexto": "izquierda",
+      "antetitulo": "Elige la iluminación industrial que combina eficiencia energética y durabilidad.",
       "titulo": "GreenPerform Highbay G5 CAmpana led",
+      "colorTitulo": "#1e2341",
+      "texto_md": "**Beneficios:**\n\n- **Alta Eficiencia**: Ahorra hasta un 60% en costos energéticos.\n- **Durabilidad Excepcional**: Vida útil de hasta 50,000 horas.\n- **Calidad de Luz Superior**: Proporciona una iluminación uniforme y sin parpadeos.",
       "botones": [
         {
           "texto": "Ver más de Highbay g5",
@@ -123,10 +127,7 @@
           "url": "https://wa.me/56990894601?text=Quiero%20agendar%20una%20visita",
           "estilo": "contornoClaro"
         }
-      ],
-      "antetitulo": "Elige la iluminación industrial que combina eficiencia energética y durabilidad.",
-      "colorTitulo": "#1e2341",
-      "texto_md": "**Beneficios:**\n\n- **Alta Eficiencia**: Ahorra hasta un 60% en costos energéticos.\n- **Durabilidad Excepcional**: Vida útil de hasta 50,000 horas.\n- **Calidad de Luz Superior**: Proporciona una iluminación uniforme y sin parpadeos."
+      ]
     }
   ]
 }
