@@ -7,8 +7,8 @@
   ],
   "protegida": false,
   "seo": {
-    "titulo": "Proyectores de area LED - INPROTAR",
-    "descripcion": "Proyectores de area LED de la familia Tango G4 son la 4.ª generación de soluciones de iluminación que brindan un rendimiento superior y una mayor vida útil.",
+    "titulo": "Proyectores de área LED para minería e industria | INPROTAR",
+    "descripcion": "Proyectores de área LED IP66 e IK08 para patios, puertos, faenas y canchas. Estudio lumínico, suministro y garantía de hasta 5 años en Chile.",
     "imagen": {
       "src": "/wp-content/uploads/2024/08/BVP431.png",
       "alt": "proyectores de area",
@@ -16,7 +16,7 @@
       "alto": 714
     },
     "publicado": "2024-08-20T15:52:01-04:00",
-    "modificado": "2025-07-18T08:55:11-04:00",
+    "modificado": "2026-12-16T18:50:34.507Z",
     "jsonld": {
       "@context": "https://schema.org",
       "@graph": [
@@ -145,15 +145,19 @@
       "oscurecer": 0.35,
       "ladoTexto": "izquierda",
       "titulo": "Potencia y Eficiencia con los Proyectores LED Tango G4 de Inprotar",
-      "botones": [],
-      "texto_md": "Proyectores de area LED de la familia Tango G4 son la 4.ª generación de soluciones de iluminación que brindan un rendimiento superior y una mayor vida útil. Ideales para una amplia gama de aplicaciones, desde áreas industriales hasta deportes recreativos, estos proyectores combinan la tecnología LED más avanzada con un diseño optimizado que reduce el peso y el área de resistencia al viento."
+      "colorTitulo": "#ffffff",
+      "texto_md": "Proyectores de area LED de la familia Tango G4 son la 4.ª generación de soluciones de iluminación que brindan un rendimiento superior y una mayor vida útil. Ideales para una amplia gama de aplicaciones, desde áreas industriales hasta deportes recreativos, estos proyectores combinan la tecnología LED más avanzada con un diseño optimizado que reduce el peso y el área de resistencia al viento.",
+      "botones": []
     },
     {
       "tipo": "bannerImagen",
       "fondo": "/wp-content/uploads/2024/08/led-flood-light-at-construction-site.jpg",
       "oscurecer": 0.36,
       "ladoTexto": "izquierda",
+      "antetitulo": "¡Confía en Inprotar para estudios personalizados y soluciones a medida!",
       "titulo": "Optimiza la seguridad y eficiencia de tus áreas con la mejor iluminación.",
+      "colorTitulo": "#fff900",
+      "texto_md": "Con los proyectores de área LED de la familia Tango G4 de Inprotar, aseguras un entorno más brillante y seguro. Maximiza el rendimiento energético y asegura la durabilidad con nuestra tecnología avanzada.",
       "botones": [
         {
           "texto": "whatssapp",
@@ -165,10 +169,7 @@
           "url": "https://wa.me/56990894601?text=Quiero%20agendar%20una%20visita",
           "estilo": "contornoClaro"
         }
-      ],
-      "antetitulo": "¡Confía en Inprotar para estudios personalizados y soluciones a medida!",
-      "colorTitulo": "#fff900",
-      "texto_md": "Con los proyectores de área LED de la familia Tango G4 de Inprotar, aseguras un entorno más brillante y seguro. Maximiza el rendimiento energético y asegura la durabilidad con nuestra tecnología avanzada."
+      ]
     },
     {
       "tipo": "fichas",
@@ -207,18 +208,21 @@
     },
     {
       "tipo": "texto",
-      "texto_md": "Todos los proyectores LED Tango G4 de Inprotar están respaldados por una garantía de hasta 5 años. Esta garantía cubre tanto defectos de fabricación como de materiales, asegurando que tu inversión esté protegida a largo plazo. Con la tranquilidad de saber que cuentas con un producto confiable y duradero, puedes centrarte en mantener tu instalación operativa y eficiente, sin preocuparte por reparaciones inesperadas o reemplazos prematuros.",
       "titulo": {
         "texto": "5 años de garantía",
         "nivel": "h2"
-      }
+      },
+      "texto_md": "Todos los proyectores LED Tango G4 de Inprotar están respaldados por una garantía de hasta 5 años. Esta garantía cubre tanto defectos de fabricación como de materiales, asegurando que tu inversión esté protegida a largo plazo. Con la tranquilidad de saber que cuentas con un producto confiable y duradero, puedes centrarte en mantener tu instalación operativa y eficiente, sin preocuparte por reparaciones inesperadas o reemplazos prematuros."
     },
     {
       "tipo": "bannerImagen",
       "fondo": "/wp-content/uploads/2024/08/APOLO8.jpg",
       "oscurecer": 0.5,
       "ladoTexto": "derecha",
+      "antetitulo": "Ilumina tus Espacios con Potencia y Precisión",
       "titulo": "Ilumina tus Centros Deportivos con Precisión y Calidad Profesional",
+      "colorTitulo": "#63d872",
+      "texto_md": "**Proyectores Tango G4 de Inprotar para Canchas de Fútbol, Tenis, Pádel y Atletismo**\nAsegura una iluminación uniforme y potente en cada rincón de tus instalaciones deportivas con nuestros proyectores de área LED Tango G4. Diseñados para ofrecer un rendimiento óptimo en canchas de fútbol, tenis, pádel y pistas de atletismo, nuestros proyectores garantizan visibilidad y seguridad en cada juego. **Eleva la experiencia deportiva con la mejor iluminación, ¡contáctanos hoy para una solución personalizada!**",
       "botones": [
         {
           "texto": "whatssapp",
@@ -230,13 +234,15 @@
           "url": "https://wa.me/56990894601?text=Quiero%20agendar%20una%20visita",
           "estilo": "contornoClaro"
         }
-      ],
-      "antetitulo": "Ilumina tus Espacios con Potencia y Precisión",
-      "colorTitulo": "#63d872",
-      "texto_md": "**Proyectores Tango G4 de Inprotar para Canchas de Fútbol, Tenis, Pádel y Atletismo**\nAsegura una iluminación uniforme y potente en cada rincón de tus instalaciones deportivas con nuestros proyectores de área LED Tango G4. Diseñados para ofrecer un rendimiento óptimo en canchas de fútbol, tenis, pádel y pistas de atletismo, nuestros proyectores garantizan visibilidad y seguridad en cada juego. **Eleva la experiencia deportiva con la mejor iluminación, ¡contáctanos hoy para una solución personalizada!**"
+      ]
     },
     {
       "tipo": "textoImagen",
+      "titulo": {
+        "texto": "¿Estás maximizando la eficiencia de tu industria con la gestión inteligente de tus activos de iluminación?",
+        "nivel": "h2"
+      },
+      "texto_md": "La gestión de activos en iluminación industrial es una herramienta crucial para maximizar la eficiencia operativa y garantizar que tus luminarias conectadas funcionen de manera óptima en todo momento. Con sistemas de control avanzados como Interact, es posible monitorear el rendimiento de cada luminaria en tiempo real, recibir notificaciones automáticas sobre fallos y realizar mantenimientos preventivos. Esto no solo minimiza el tiempo de inactividad, sino que también asegura que la iluminación esté siempre en las condiciones adecuadas para evitar accidentes y mejorar la productividad.",
       "imagen": {
         "src": "/wp-content/uploads/2024/08/Picturjhujhe1-1024x984.png",
         "alt": "",
@@ -244,12 +250,7 @@
         "alto": 769
       },
       "imagenAlLado": "izquierda",
-      "texto_md": "La gestión de activos en iluminación industrial es una herramienta crucial para maximizar la eficiencia operativa y garantizar que tus luminarias conectadas funcionen de manera óptima en todo momento. Con sistemas de control avanzados como Interact, es posible monitorear el rendimiento de cada luminaria en tiempo real, recibir notificaciones automáticas sobre fallos y realizar mantenimientos preventivos. Esto no solo minimiza el tiempo de inactividad, sino que también asegura que la iluminación esté siempre en las condiciones adecuadas para evitar accidentes y mejorar la productividad.",
-      "botones": [],
-      "titulo": {
-        "texto": "¿Estás maximizando la eficiencia de tu industria con la gestión inteligente de tus activos de iluminación?",
-        "nivel": "h2"
-      }
+      "botones": []
     },
     {
       "tipo": "faq",
