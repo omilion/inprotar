@@ -16,7 +16,7 @@
       "alto": 534
     },
     "publicado": "2024-08-20T01:37:18-04:00",
-    "modificado": "2026-12-16T18:50:01.592Z",
+    "modificado": "2026-12-16T18:50:05.457Z",
     "jsonld": {
       "@context": "https://schema.org",
       "@graph": [
@@ -271,21 +271,34 @@
       ]
     },
     {
-      "tipo": "textoImagen",
-      "titulo": {
-        "texto": "¿Estás maximizando la eficiencia de tu industria con la gestión inteligente de tus activos de iluminación?",
-        "nivel": "h2"
-      },
-      "texto_md": "La gestión de activos en iluminación industrial es una herramienta crucial para maximizar la eficiencia operativa y garantizar que tus luminarias conectadas funcionen de manera óptima en todo momento. Con sistemas de control avanzados como Interact, es posible monitorear el rendimiento de cada luminaria en tiempo real, recibir notificaciones automáticas sobre fallos y realizar mantenimientos preventivos. Esto no solo minimiza el tiempo de inactividad, sino que también asegura que la iluminación esté siempre en las condiciones adecuadas para evitar accidentes y mejorar la productividad.",
-      "imagen": {
-        "src": "/wp-content/uploads/2024/08/Picturjhujhe1-1024x984.png",
-        "alt": "",
-        "ancho": 800,
-        "alto": 769,
-        "pie": "Campanas LED industriales"
-      },
-      "imagenAlLado": "izquierda",
-      "botones": []
+      "tipo": "faq",
+      "titulo": "Preguntas Frecuentes sobre Campanas LED industriales",
+      "preguntas": [
+        {
+          "pregunta": "¿Qué beneficios ofrecen las campanas LED industriales en comparación con las luminarias tradicionales?",
+          "respuesta_md": "Las campanas LED industriales de Inprotar ofrecen una mayor eficiencia energética, reduciendo el consumo de electricidad hasta en un 65% en comparación con tecnologías tradicionales. Además, su vida útil extendida de más de 50,000 horas minimiza la necesidad de reemplazos frecuentes, lo que reduce costos operativos a largo plazo."
+        },
+        {
+          "pregunta": "¿Son adecuadas las campanas LED de Inprotar para diferentes alturas de instalación en naves industriales?",
+          "respuesta_md": "Sí, nuestras campanas LED están diseñadas para adaptarse a diversas alturas de instalación. Tanto la familia BY698X como la BY570X ofrecen opciones de flujo luminoso y distribución de luz que garantizan una iluminación uniforme en cualquier altura."
+        },
+        {
+          "pregunta": "¿Qué sistemas de control inteligente están disponibles para las campanas LED de Inprotar?",
+          "respuesta_md": "Las campanas LED de Inprotar están equipadas con el sistema de control Interact Pro, que permite una gestión inteligente de la iluminación, incluyendo el monitoreo en tiempo real, control grupal y ajustes automáticos de luz según las necesidades del espacio."
+        },
+        {
+          "pregunta": "¿Qué garantía ofrece Inprotar para sus campanas LED industriales?",
+          "respuesta_md": "Inprotar ofrece una garantía de 5 años en todas sus campanas LED industriales, asegurando que tu inversión esté protegida y que cualquier defecto de fabricación sea cubierto durante este periodo."
+        },
+        {
+          "pregunta": "¿Qué significa la clasificación IP65 en las campanas LED industriales de Inprotar y qué ventajas ofrece?",
+          "respuesta_md": "La clasificación IP65 indica que las campanas LED de Inprotar son completamente a prueba de polvo y están protegidas contra chorros de agua a presión desde cualquier dirección. Esto las hace ideales para entornos industriales donde pueden estar expuestas a partículas de polvo o humedad, garantizando un rendimiento fiable y duradero sin comprometer la seguridad o la eficiencia de la iluminación."
+        },
+        {
+          "pregunta": "¿Qué materiales se utilizan en las campanas LED de Inprotar y cuáles son sus ventajas?",
+          "respuesta_md": "Las campanas LED de Inprotar están fabricadas con una carcasa de aluminio de alta calidad y una cubierta de policarbonato. El aluminio ofrece una excelente disipación del calor, lo que prolonga la vida útil de la luminaria, mientras que el policarbonato proporciona una protección resistente a impactos y un óptimo rendimiento lumínico. Estos materiales aseguran durabilidad, resistencia a condiciones adversas y mantenimiento mínimo, lo que es crucial en entornos industriales exigentes."
+        }
+      ]
     },
     {
       "tipo": "faq",
