@@ -568,5 +568,53 @@
         ]
       }
     ]
+  },
+  {
+    "ruta": "/producto/luminaria-solar-led-schreder-sol-one-maxi/",
+    "nombre": "Luminaria solar LED Schréder SOL-ONE MAXI",
+    "sku": "",
+    "unidad": "iluminacion",
+    "marcas": [
+      "schreder"
+    ],
+    "resumen_md": "La SOL-ONE MAXI de Schréder es una luminaria solar autónoma que integra en un solo cuerpo el módulo solar, la batería de litio, el controlador de carga MPPT y el motor LED. Funciona sin red eléctrica ni zanjas, de atardecer a amanecer, y entrega hasta 18.424 lm con una eficacia de hasta 241 lm/W. INPROTAR la suministra, la configura y la pone en marcha bajo el DS N°1 del Ministerio del Medio Ambiente.",
+    "descripcion_md": "## Iluminación autónoma, sin red eléctrica\n\n- Módulo solar monocristalino de 120 W con inclinación fija de 5°: no requiere orientarse hacia el sol.\n- Batería de litio sin mantenimiento, de 36 Ah o 72 Ah según la versión.\n- Autonomía declarada por el fabricante de hasta dos días consecutivos nublados o lluviosos.\n- Controlador MPPT con interruptor crepuscular, registro de datos de hasta 30 días y perfiles de regulación de hasta 6 tramos de horario y nivel de luz.\n- Sensor de movimiento PIR o de microondas opcional, para luz a demanda.\n\n## Diseñada para cuidar el cielo nocturno\n\nEmisión hacia el hemisferio superior (ULOR) de 0 % y temperatura de color de 3000 K, 4000 K o 5700 K. INPROTAR configura cada proyecto con la dimerización que exige el DS N°1 y verifica en terreno los niveles de iluminación con luxómetro.\n\n## Experiencia en gran minería\n\nINPROTAR realizó la ingeniería de detalle y la puesta en marcha de las SOL-ONE, versiones 1445 y 2075, en un proyecto de relaves de la gran minería del cobre en el norte de Chile, ubicado en un Área de Protección Especial Astronómica. Las 193 luminarias del proyecto son Schréder, y 132 de ellas son solares.\n\n## Especificaciones técnicas\n\n- **Modelos de la familia:** 840, 1245, 1445, 1470, 1675 y 2075\n- **Flujo luminoso:** hasta 18.424 lm\n- **Eficacia:** hasta 241 lm/W\n- **Tensión del sistema:** 12 V CC\n- **Temperatura de color:** 3000 K, 4000 K y 5700 K\n- **Hermeticidad e impacto:** IP66 e IK08\n- **Materiales:** ASA y aluminio inyectado\n- **Dimensiones y peso:** 1207 × 509 × 201 mm, hasta 25 kg\n- **Montaje:** sobre poste, espiga Ø76 mm con inserción mínima de 80 mm\n- **Vida útil LED:** 100.000 h L90B10\n- **Temperatura ambiente de operación:** −10 °C a +40 °C\n- **Garantía:** hasta 5 años, según los términos del fabricante\n- **Fabricante:** BEKA Schréder, Sudáfrica\n\n## Cotiza con INPROTAR\n\nEscríbenos a ventas@inprotar.com o por WhatsApp al +56 9 9089 4601.\n\n*Datos: ficha técnica SOL-ONE de BEKA Schréder (edición 2024-11) y schreder.com, consultados el 21-12-2026.*",
+    "imagenes": [
+      {
+        "src": "/wp-content/uploads/2026/12/inprotar-logo-ficha-schreder.png",
+        "alt": "Luminaria solar LED Schréder SOL-ONE MAXI - INPROTAR"
+      }
+    ],
+    "categorias": [
+      "/categoria-producto/iluminacion-solar-led/"
+    ],
+    "atributos": [
+      {
+        "nombre": "Modelo",
+        "valores": [
+          "840",
+          "1245",
+          "1445",
+          "1470",
+          "1675",
+          "2075"
+        ]
+      },
+      {
+        "nombre": "Batería de litio",
+        "valores": [
+          "36 Ah",
+          "72 Ah"
+        ]
+      },
+      {
+        "nombre": "Temperatura de color",
+        "valores": [
+          "3000 K",
+          "4000 K",
+          "5700 K"
+        ]
+      }
+    ]
   }
 ]
